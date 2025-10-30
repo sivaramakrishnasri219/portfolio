@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website - Sivaram ch</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a7124d2f65.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class=" container">
+        <nav>
+            <img src="images/logo1.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="hideMenu()"></i>
+
+            </ul>
+            <i class="fas fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class ="header-text">
+            <h2>Python developer</h2>
+            <h1>Hi,I'm <span> Sivarama krishna.ch</span><br>I am from  India.</h1>
+        </div>
+    </div>
+</div>
+<!--------------About section------------------>
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="About-col-1">
+                <img src="images/user.png.jpeg" alt="">
+            </div>
+            <div class="About-col-2">
+                <h1 class="sub-title">About me</h1>
+                <p>
+                    I am Sivarama krishna.ch, 
+                    a passionate Python developer with a strong foundation in programming and software development.
+                     I have experience in building web applications, data analysis, and automation using Python.
+                     I am dedicated to continuous learning and staying updated with the latest industry trends to deliver efficient and innovative solutions.
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-link active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-link" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-link" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-content active-tab" id="skills">
+                    <ul>
+                        <li><span>programming language</span><br>  Proficient in Python programming language</li>
+                        <li><span>Web technologies</span><br>Proficient with web frameworks like Django</li>
+                        <li><span>front-end technologies</span><br>Knowledge of front-end technologies such as HTML, CSS, and JavaScript</li>
+                        <li><span>databases</span><br>Familiarity with databases like MySQL and PostgreSQL</li>
+                        <li><span>VCS</span><br>Understanding of version control systems like Git</li>
+                    </ul>
+                </div>
+                <div class="tab-content" id="experience">
+                    <ul>
+                        <li><span>Project Experience1:</span><br>Project Name: VEHICLE TO VEHICLE COMMUNICATION USING LI-FI TECHNOLOGY<br>
+                        Abstract:- Vehicle-to-vehicle communication has proven to be the most successful method of reducing vehicle
+                        accidents. In this study, the suggested application of Li-Fi technology consists primarily of light emitting diode bulbs as a
+                        means of connectivity, with data sent over the spectrum of light as an optical wireless medium for signal propagation.
+                        </li>
+                        <li><span>Project Experience2: </span><br>Project Name: MULTILEVEL SECURITY BASED ACCESS CONTROL SYSTEM<br>
+                        Abstract: - I designed and implemented a state-of-the-art Multiple Security Access Control System, offering
+                        comprehensive protection for sensitive areas and resources within various environments. This system was developed to
+                        enhance security measures by efficiently managing and monitoring access to restricted location.</li>
+                    </ul>
+                </div>
+                <div class="tab-content" id="education">
+                    <ul>
+                        <li><span>B.Tech</span><br> DVR & Dr. HS MIC Collage of Technology, Kanchikacherla passed in 2023 Electronics and
+                        Communication Engineering with 7.2 CGPA
+                        </li>
+                        <li><span>Intermediate </span><br> Vikas junior college, Vissanapeta passed in 2019 with 7.4 CGPA</li>
+                        <li><span>S.S.C</span><br> ABM high School, Ammireddygudem passed in 2017 with 7.5 CGPA</li>
+                    </ul>
+                </div>
+            </div>
+       </div>
+    </div>
+</div>
+<!------------Services----------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title"> My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-laptop-code"></i>
+                <h2>Web Development</h2>
+                <p>Building responsive and user-friendly websites using HTML, CSS,
+                JavaScript, and Python frameworks like Django.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-database"></i>
+                <h2>Data Analysis</h2>
+                <p>Analyzing and interpreting data using libraries like Pandas,
+                NumPy, and Matplotlib to derive insights and support decision-making.
+                </p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-robot"></i>
+                <h2>Automation Scripts</h2>
+                <p>Creating scripts to automate repetitive tasks, improving efficiency and productivity in various workflows.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!------------Portfolio section----------->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work1.jpeg" alt="">
+                <div class="layer">
+                    <h3>Web Development</h3>
+                    <p> the process of building and maintaining websites and web applications, which involves tasks like coding, designing, and managing databases.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work2.jpeg" alt="">
+                <div class="layer">
+                    <h3>Data Analysis</h3>
+                    <p> the process of collecting, cleaning, transforming, and interpreting data to find useful information, identify patterns, and support decision-making.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work3.jpeg" alt="">
+                <div class="layer">
+                    <h3>Automation Scripts</h3>
+                    <p> Python is widely used for creating automation scripts due to its simplicity, extensive libraries, and cross-platform compatibility.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+</div>
+<!------------Contact section----------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-envelope"></i> sivaram@gmail.com</p>
+                <p><i class="fa-solid fa-phone-volume"></i> +91 6281591988</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="images/My CV.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright©2025 Sivaram krishna.ch Made with<i class="fas fa-hearts"></i></p>
+    </div>
+</div>
+<!---JavaScript for tab--->
+<script>
+    var tablinks = document.getElementsByClassName("tab-link");
+    var tabcontents = document.getElementsByClassName("tab-content");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<!---JavaScript for menu--->
+<script>
+    var sidemunu = document.getElementById("sidemenu");
+    function showMenu(){
+        sidemunu.style.right="0";
+    }
+    function hideMenu(){
+        sidemunu.style.right="-200px";
+    }
+</script>
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzppwArOIYPTW16HtsYJZOS22YPkJV-pTmEunw45rn8fwNFRP6aS6pjX3RmGsIixlVC/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg");
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully";
+        setTimeout(function(){
+            msg.innerHTML = "";
+        },5000);
+        form.reset();
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
